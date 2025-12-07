@@ -1,0 +1,106 @@
+================================================================================
+  QUICK RUN GUIDE - Step by Step
+================================================================================
+
+📍 LOCATION: Run all commands from project root
+   C:\Users\hp\Desktop\Amazonpro
+
+================================================================================
+
+STEP 1: INSTALL DEPENDENCIES
+-----------------------------
+
+Run this ONE command to install everything:
+
+  npm run install-all
+
+This installs:
+  ✓ Root dependencies
+  ✓ Server dependencies (Express, MySQL, AI SDKs)
+  ✓ Client dependencies (React, etc.)
+
+================================================================================
+
+STEP 2: INSTALL GEMINI PACKAGE
+-------------------------------
+
+  cd server
+  npm install @google/generative-ai
+  cd ..
+
+================================================================================
+
+STEP 3: CONFIGURE .env FILE
+---------------------------
+
+Edit: server/.env
+
+Make sure it has:
+  DB_PASSWORD=your_mysql_password        ← Change this!
+  GEMINI_API_KEY=AIzaSyC4BLtetcC1h9HgpuZq7fDQa4t80B9LGDg  ← Already set!
+
+================================================================================
+
+STEP 4: START MYSQL
+-------------------
+
+Option A - XAMPP:
+  Open XAMPP Control Panel → Start MySQL
+
+Option B - Services:
+  Win+R → services.msc → Start MySQL80
+
+Option C - Command:
+  net start MySQL80
+
+================================================================================
+
+STEP 5: RUN THE PROJECT
+------------------------
+
+From project root:
+
+  npm run dev
+
+This starts:
+  ✓ Backend: http://localhost:5000
+  ✓ Frontend: http://localhost:3000
+
+================================================================================
+
+STEP 6: OPEN BROWSER
+--------------------
+
+Go to: http://localhost:3000
+
+================================================================================
+
+✅ COMPLETE COMMAND SEQUENCE
+-----------------------------
+
+  cd C:\Users\hp\Desktop\Amazonpro
+  npm run install-all
+  cd server
+  npm install @google/generative-ai
+  cd ..
+  npm run dev
+
+(Don't forget to start MySQL first!)
+
+================================================================================
+
+🔍 VERIFY EVERYTHING IS READY
+------------------------------
+
+Before running, check:
+  [ ] Dependencies installed (npm run install-all)
+  [ ] Gemini package installed
+  [ ] MySQL is running
+  [ ] .env file configured
+  [ ] Ready to run: npm run dev
+
+================================================================================
+
+
+
+

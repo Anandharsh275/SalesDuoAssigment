@@ -1,0 +1,45 @@
+================================================================================
+  TEST ASINs - Quick Reference
+================================================================================
+
+✅ RECOMMENDED FOR TESTING:
+--------------------------
+
+B08N5WRWNW  ← Ring Video Doorbell (Best for testing - reliable)
+
+OTHER VALID ASINs:
+------------------
+
+B09B8V1LZ3  - Echo Dot (5th Gen)
+B08XVYZ1Y5  - Fire TV Stick 4K
+B08KTZ8249  - Kindle Paperwhite
+B09JQMJSXY  - Apple AirPods Pro
+B0863TXGM3  - Sony WH-1000XM4 Headphones
+B07VGRJDFY  - Nintendo Switch
+B0B7BP6CJN  - Samsung Galaxy Watch
+
+================================================================================
+
+HOW TO USE:
+-----------
+
+1. Open: http://localhost:3000
+2. Enter ASIN: B08N5WRWNW
+3. Click "Optimize"
+4. Wait for results!
+
+================================================================================
+
+ASIN FORMAT:
+------------
+
+✓ 10 characters (letters and numbers)
+✓ Example: B08N5WRWNW
+✗ No spaces, dashes, or special characters
+✗ Must be exactly 10 characters
+
+================================================================================
+
+
+
+

@@ -1,0 +1,95 @@
+================================================================================
+  QUICK SETUP: Real Amazon Data (Legal Method)
+================================================================================
+
+🎯 GOAL: Get real Amazon product data legally using PA-API
+
+================================================================================
+
+STEP 1: CREATE AMAZON ASSOCIATES ACCOUNT
+----------------------------------------
+
+1. Go to: https://affiliate-program.amazon.com/
+2. Click "Join Now for Free"
+3. Sign in with Amazon account
+4. Complete application:
+   - Website/Blog (required - can be simple blog)
+   - Payment info
+   - Tax info
+5. Submit and wait 1-2 days for approval
+
+================================================================================
+
+STEP 2: GET PA-API CREDENTIALS
+-------------------------------
+
+Once approved:
+
+1. Go to: https://affiliate-program.amazon.com/assoc_credentials/home
+2. Click "Create Access Key"
+3. Copy these 3 things:
+   - Access Key ID (starts with AKIA...)
+   - Secret Access Key (long string - SAVE IMMEDIATELY!)
+   - Partner Tag (looks like yourstore-20)
+
+================================================================================
+
+STEP 3: ADD TO .env FILE
+-------------------------
+
+Edit: server/.env
+
+Add these lines:
+
+  AWS_ACCESS_KEY_ID=your_access_key_here
+  AWS_SECRET_ACCESS_KEY=your_secret_key_here
+  AWS_PARTNER_TAG=your_partner_tag_here
+  AWS_REGION=us-east-1
+
+Remove or comment out:
+  # USE_MOCK_DATA=true
+
+================================================================================
+
+STEP 4: RESTART SERVER
+-----------------------
+
+1. Stop: Ctrl+C
+2. Start: npm run dev
+3. Check console: Should see "Using Amazon PA-API"
+
+================================================================================
+
+STEP 5: TEST
+------------
+
+1. Go to: http://localhost:3000
+2. Enter ASIN: B08N5WRWNW
+3. Click "Optimize"
+4. Should work with REAL data! ✅
+
+================================================================================
+
+✅ SUMMARY
+----------
+
+1. Create Associates account (free, 1-2 day approval)
+2. Get PA-API credentials
+3. Add to .env
+4. Restart server
+5. Use real data!
+
+================================================================================
+
+📚 RESOURCES
+------------
+
+Associates: https://affiliate-program.amazon.com/
+Credentials: https://affiliate-program.amazon.com/assoc_credentials/home
+PA-API Docs: https://webservices.amazon.com/paapi5/documentation/
+
+================================================================================
+
+
+
+

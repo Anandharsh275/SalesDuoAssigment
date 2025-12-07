@@ -1,0 +1,103 @@
+================================================================================
+  AMAZON PRODUCT OPTIMIZER - QUICK START GUIDE
+================================================================================
+
+📍 WHERE TO MAKE CHANGES:
+-------------------------
+
+ONLY ONE FILE NEEDS TO BE EDITED: server/.env
+
+This file contains:
+  - MySQL database password
+  - OpenAI API key
+
+================================================================================
+
+📝 STEP-BY-STEP SETUP:
+-----------------------
+
+STEP 1: Install Dependencies
+  Command: npm run install-all
+  Location: Run in project root (C:\Users\hp\Desktop\Amazonpro)
+
+STEP 2: Configure server/.env file
+  Location: server/.env
+  Edit these two lines:
+  
+  DB_PASSWORD=your_mysql_password_here
+  OPENAI_API_KEY=your_openai_api_key_here
+  
+  Get OpenAI key from: https://platform.openai.com/api-keys
+
+STEP 3: Start MySQL Server
+  Make sure MySQL is running on your computer
+
+STEP 4: Run the Project
+  Command: npm run dev
+  Location: Run in project root
+  
+  This starts:
+    - Backend: http://localhost:5000
+    - Frontend: http://localhost:3000
+
+STEP 5: Open Browser
+  Go to: http://localhost:3000
+
+================================================================================
+
+🔑 WHAT TO CHANGE IN server/.env:
+----------------------------------
+
+Current content (example):
+  PORT=5000
+  DB_HOST=localhost
+  DB_USER=root
+  DB_PASSWORD=your_password          ← CHANGE THIS
+  DB_NAME=amazon_optimizer
+  OPENAI_API_KEY=your_openai_api_key_here  ← CHANGE THIS
+
+After editing:
+  PORT=5000
+  DB_HOST=localhost
+  DB_USER=root
+  DB_PASSWORD=MyActualPassword123   ← Your MySQL password
+  DB_NAME=amazon_optimizer
+  OPENAI_API_KEY=sk-proj-abc123...  ← Your OpenAI API key
+
+================================================================================
+
+🚀 HOW TO RUN:
+--------------
+
+Option 1 (Recommended): Run both together
+  npm run dev
+
+Option 2: Run separately
+  Terminal 1: cd server && npm start
+  Terminal 2: cd client && npm start
+
+================================================================================
+
+✅ CHECKLIST BEFORE RUNNING:
+-----------------------------
+
+[ ] Dependencies installed (npm run install-all)
+[ ] server/.env file edited with MySQL password
+[ ] server/.env file edited with OpenAI API key
+[ ] MySQL server is running
+[ ] Ready to run: npm run dev
+
+================================================================================
+
+📚 MORE DETAILS:
+----------------
+
+- 🎯 START HERE: START_HERE.md (Complete overview)
+- 📦 MySQL Setup: MYSQL_SETUP.md (If you don't have MySQL)
+- 🤖 OpenAI Setup: OPENAI_SETUP.md (If you don't have API key)
+- 📋 Full setup guide: SETUP_GUIDE.md
+- ⚙️ Configuration details: CONFIGURATION.md
+- 📖 Complete documentation: README.md
+
+================================================================================
+
